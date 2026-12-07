@@ -1,0 +1,6 @@
+{
+  "name": "Abyssal 404",
+  "description": "An interactive underwater 404 ecosystem with real-time water simulation, custom GLSL caustics, schooling fish, swaying kelp, and sculptural 3D typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
